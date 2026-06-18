@@ -4,7 +4,7 @@ DriveDesk is a modern placement management dashboard designed for students to tr
 
 ## 🌐 Live Demo
 
-[Add your Vercel Link Here]
+https://drivedesk-placement-trackers.vercel.app/
 
 ---
 
@@ -99,9 +99,10 @@ DriveDesk centralizes placement activities into a single dashboard, helping stud
 
 ---
 
-## 📸 Screenshots
+<img width="1892" height="912" alt="image" src="https://github.com/user-attachments/assets/1823006a-406a-4a72-ad9a-12789911c5a4" />
+<img width="1876" height="917" alt="image" src="https://github.com/user-attachments/assets/a5ca9a83-b131-4e15-bfed-024eeb787b24" />
+<img width="1865" height="872" alt="image" src="https://github.com/user-attachments/assets/39a625c9-cc5f-481c-999e-bee294c828b8" />
 
-Add screenshots here after deployment.
 
 ---
 
