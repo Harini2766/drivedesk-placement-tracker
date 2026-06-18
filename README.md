@@ -1,16 +1,120 @@
-# React + Vite
+# 🚀 DriveDesk – Smart Placement Drive Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+DriveDesk is a modern placement management dashboard designed for students to track placement drives, application progress, interview stages, deadlines, preparation status, and overall placement readiness from a single interface.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Add your Vercel Link Here]
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+### 📋 Placement Drive Management
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Add, edit, and delete placement drives
+* Track company name, role, package, deadline, and interview round
+* Store company-specific notes and preparation plans
+
+### 📊 Placement Readiness Score
+
+* Dynamic readiness score out of 100
+* Calculated using:
+
+  * Application status
+  * Interview progress
+  * Preparation checklist completion
+  * Deadline urgency
+
+### ✅ Preparation Checklist
+
+Track readiness for each company:
+
+* Resume Ready
+* Aptitude Prepared
+* Coding Prepared
+* HR Answers Ready
+
+### 🔍 Smart Search & Filters
+
+* Search by company or role
+* Filter by application status
+* Filter by priority level
+
+### ⏰ Deadline Tracking
+
+* Upcoming deadline alerts
+* Urgent application identification
+* Expired deadline detection
+
+### 📈 Progress Monitoring
+
+* Placement statistics dashboard
+* Applied companies count
+* Interview stage count
+* Selection count
+* Urgent drives overview
+
+### 📁 Data Export
+
+* Export placement records to CSV
+* Download progress reports
+
+### 💾 Persistent Storage
+
+* LocalStorage integration
+* Data remains available after page refresh
+
+### 📱 Responsive Design
+
+* Desktop optimized
+* Tablet friendly
+* Mobile responsive
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+* React.js
+* Bootstrap 5
+* React Icons
+
+### Storage
+
+* Browser LocalStorage
+
+### Deployment
+
+* Vercel
+
+---
+
+## 🎯 Problem Solved
+
+Students often miss placement deadlines and struggle to track multiple applications across different companies.
+
+DriveDesk centralizes placement activities into a single dashboard, helping students stay organized and prepared throughout the recruitment process.
+
+---
+
+## 📸 Screenshots
+
+Add screenshots here after deployment.
+
+---
+
+## 👩‍💻 Developer
+
+Harini L S
+
+Email: [harini.2766@gmail.com](mailto:harini.2766@gmail.com)
+
+GitHub: https://github.com/Harini2766
+
+---
+
+## 🔗 Special Requirement
+
+This project includes the required "Built for Digital Heroes" integration as part of the Digital Heroes Developer Trial Task.
